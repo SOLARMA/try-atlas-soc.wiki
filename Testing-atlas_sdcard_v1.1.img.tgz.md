@@ -8,4 +8,7 @@ wget http://releases.rocketboards.org/release/2015.10/atlas/atlas_sdcard_v1.1.im
 ```
 
 Then extract the tarball and use [Etcher](https://etcher.io/) to burn the `atlas_sdcard_v1.1.img` file to a Micro SD-Card.
+
 TODO
+
+<!-- EOF -->
