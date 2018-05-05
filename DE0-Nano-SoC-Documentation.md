@@ -5,11 +5,11 @@
 * [Atlas-Soc Development Platform](https://rocketboards.org/foswiki/view/Documentation/AtlasSoCDevelopmentPlatform) page on RocketBoards.org
 * [Terasic Atlas-SoC Kits](https://www.mouser.it/new/terasic-technologies/terasic-atlas-soc-kit/) product page on Mouser.it
 
-## DE0-Nano-SoC Kit/Atlas-Soc Kit
+## DE0-Nano-SoC Kit/Atlas-Soc Kit Resources
 
 (from <http://soc.terasic.com>)
 
-### DE0-Nano-Soc Resources
+### DE0-Nano-SoC Resources
 
 #### Documents
 
@@ -55,5 +55,22 @@ TODO
 ### System Block Diagram
 
 ![System Block Diagram](https://rocketboards.org/foswiki/pub/Documentation/AtlasSoCDevelopmentPlatform/System-Block-Diagram.jpg "System Block Diagram")
+
+## What's different between the DE0-Nano-SoC kit and the Atlas-SoC kit?     
+
+(from http://www.terasic.com.tw/cgi-bin/page/archive.pl?Language=English&CategoryNo=163&No=941&PartNo=5)
+
+The DE0-Nano-SoC kit  uses the same printed circuit board as the Altas-SoC development platform. The only difference is the getting-started process for the two kits. Both kits come with a unique set of reference designs, tools, and documentation providing very different user experiences. Here's how to decide which is better for you:
+
+DE0-Nano-SoC: Designed for the hardware developer. It provides reference designs and tutorials to guide you through your first FPGA, HPS, and system designs.
+Atlas-SoC: Designed for the embedded software developer. It boots Linux, runs web and VNC servers, and provides reference designs, development tools, and tutorials to accelerate the learning curve of developing software for SoCs.
+
+Can’t decide which to use? Here’s how to get them both.
+Regardless of which kit you have, the reference designs, tools, documentation, and SD card images are available for free download. Because the hardware is the same, you can turn a DE0-Nano-SoC kit  into an Atlas-SoC kit , or visa-versa, with a simple download and flash card update. Here's where to get the kit"soft" content:
+
+* DE0-Nano-SoC: Available at the Terasic web site [here](http://www.terasic.com.tw/cgi-bin/page/archive.pl?Language=English&CategoryNo=205&No=941&PartNo=4#soc)
+* Atlas-SoC: Available at the Terasic web site [here](http://www.terasic.com.tw/cgi-bin/page/archive.pl?Language=English&CategoryNo=205&No=941&PartNo=4#Alt)
+
+For more details on the Atlas-SoC kit, please visit: <http://www.rocketboards.org/atlas-soc>
 
 <!-- EOF -->
