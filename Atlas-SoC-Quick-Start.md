@@ -5,3 +5,5 @@
 5. Look for a **mass storage device** to appear on the PC
 6. Open the drive and click on **START.htm**
 7. Follow the instructions on the PC
+
+**NOTE**: Download System CD from <http://soc.terasic.com>
