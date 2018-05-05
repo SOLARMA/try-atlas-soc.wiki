@@ -1,4 +1,4 @@
-
+* Download System CD from <http://soc.terasic.com>
 * [Atlas-Soc Development Platform](https://rocketboards.org/foswiki/view/Documentation/AtlasSoCDevelopmentPlatform) page on RocketBoards.org
 * [Terasic Atlas-SoC Kits](https://www.mouser.it/new/terasic-technologies/terasic-atlas-soc-kit/) product page on Mouser.it
 
