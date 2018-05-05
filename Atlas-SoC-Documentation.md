@@ -31,19 +31,27 @@
 
 #### Documents
 
-TODO
+* [DE0-Nano-SoC QSG](http://www.terasic.com.tw/attachment/archive/941/DE0-Nano-SoC_QSG.pdf) - Version 1.0.0, 2015-05-21
+* [DE0-Nano-SoC User Manual (rev.B0 / rev.C0 Board)](http://www.terasic.com.tw/attachment/archive/941/DE0-Nano-SoC_User_manual.pdf) - Version 1.5, 2015-12-29
+* DE0-Nano-SoC User Manual (rev.C1 Board) - Version 1.6, 2015-12-29
+* DE0-Nano-SoC User Manual (rev.D0 Board) - Version 1.7, 2018-04-11
 
 #### CD-ROM
 
-TODO
+* [DE0-Nano-SoC CD-ROM (rev.B0 / rev.C0 Board)](http://www.terasic.com/downloads/cd-rom/de0-nano-soc/) - Version 1.1.0, 2015-12-29
+* DE0-Nano-SoC CD-ROM (rev.C1 Board) - Version 1.2.0, 2017-09-05
+* DE0-Nano-SoC CD-ROM (rev.D0 Board) - Version 1.3.0, 2016-04-11
 
 #### Reference Designs with Selected Daughter Cards
 
-TODO
+* [LT24](http://cd-lt24.terasic.com/) - Version 1.0.0, 2015-06-02
+* [Arduino 1.8" TFT](http://www.terasic.com/downloads/cd-rom/de0-nano-soc/) - Version 1.0.0, 2015-06-02
 
 #### Linux BSP (Board Support Package): MicroSD Card Image
 
-TODO
+* [Linux Console](http://www.terasic.com/downloads/cd-rom/de0-nano-soc/linux_BSP/DE0_Nano_SoC_Linux_Console_3.13.zip)
+* [Linux LXDE Desktop with Multi-Touch LCD](http://www.terasic.com/downloads/cd-rom/de0-nano-soc/linux_BSP/DE0_SoC_MTL2_LXDE.zip)
+* [VIP Camera With the HPS DDR3](http://www.terasic.com/downloads/cd-rom/de0-nano-soc/linux_BSP/DE0_SoC_MTL2_D5M.zip)
 
 ### Atlas-SoC Kit Resources
 
