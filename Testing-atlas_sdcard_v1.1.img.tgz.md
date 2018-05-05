@@ -23,7 +23,7 @@ Linux version 4.0.0-altera (dwesterg@sj-dwesterg2-ll) (gcc version 4.9.3 2014103
 root@atlas_sockit:~# 
 ```
 
-(2018-05-06 17:00 CEST)
+(2018-05-06 17:30 CEST)
 
 Checking new 16 GB microSD Card programmed with `atlas_sdcard_v1.1.img.tgz`
 
