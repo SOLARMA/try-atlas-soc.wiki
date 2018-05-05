@@ -45,7 +45,7 @@ TODO
 
 TODO
 
-### Atlas-Soc Kit Resources
+### Atlas-SoC Kit Resources
 
 #### Reference Designs and Community Support
 
@@ -56,7 +56,7 @@ TODO
 * [Atlas-Soc User Manual](http://www.terasic.com.tw/cgi-bin/page/archive_download.pl?Language=English&No=941&FID=65cce14b2f7ea53d00de4dbdc8678b80) Version 1.2, 2015-10-20
 * [Atlas-Soc QSG](http://www.terasic.com.tw/cgi-bin/page/archive_download.pl?Language=English&No=941&FID=e0bb25bbe38f85086ad8b0db968b6ad4) Version 1.1, 2015-10-08
 
-### Atlas-Soc Kit Examples
+### Atlas-SoC Kit Examples
 
 1. [RocketBoards Website](http://rocketboards.org/)
 2. [VIP Camera With the HPS DDR3 on Atlas-SoC Kit | Projects | RocketBoards.org](http://rocketboards.org/foswiki/view/Projects/VIPCameraWithTheHPSDDR3OnAtlasSoCKit)
