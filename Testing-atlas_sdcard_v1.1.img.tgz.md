@@ -15,7 +15,7 @@ Then extract the tarball and use [Etcher](https://etcher.io/) to burn the `atlas
 
 (2018-05-06 17:00 CEST)
 
-Checking original 4GB microSD Card provided with the Atlas-SoC Kit
+Checking original 4 GB MicroSD Card provided with the Atlas-SoC Kit
 
 ```
 root@atlas_sockit:~# cat /proc/version
@@ -25,7 +25,7 @@ root@atlas_sockit:~#
 
 (2018-05-06 17:30 CEST)
 
-Checking new 16 GB microSD Card programmed with `atlas_sdcard_v1.1.img.tgz`
+Checking new 16 GB MicroSD Card programmed with `atlas_sdcard_v1.1.img.tgz`
 
 ``` 
 TODO
