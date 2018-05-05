@@ -5,6 +5,24 @@
 * [Atlas-Soc Development Platform](https://rocketboards.org/foswiki/view/Documentation/AtlasSoCDevelopmentPlatform) page on RocketBoards.org
 * [Terasic Atlas-SoC Kits](https://www.mouser.it/new/terasic-technologies/terasic-atlas-soc-kit/) product page on Mouser.it
 
+## Photos and Block Diagrams
+
+(from <http://www.rocketboards.org/>)
+
+### Board Photos
+
+![Board Top](https://rocketboards.org/foswiki/pub/Documentation/AtlasSoCDevelopmentPlatform/Board-Top.jpg "Board Top")
+
+![Board Bottom](https://rocketboards.org/foswiki/pub/Documentation/AtlasSoCDevelopmentPlatform/Board-Bottom.jpg "Board Bottom")
+
+### Board Block Diagram
+
+![Board Block Diagram](https://rocketboards.org/foswiki/pub/Documentation/AtlasSoCDevelopmentPlatform/DE0-Nano-SoC_Block_Diagram.jpg "Board Block Diagram")
+
+### System Block Diagram
+
+![System Block Diagram](https://rocketboards.org/foswiki/pub/Documentation/AtlasSoCDevelopmentPlatform/System-Block-Diagram.jpg "System Block Diagram")
+
 ## DE0-Nano-SoC Kit/Atlas-Soc Kit Resources
 
 (from <http://soc.terasic.com>)
@@ -38,23 +56,15 @@ TODO
 * [Atlas-Soc User Manual](http://www.terasic.com.tw/cgi-bin/page/archive_download.pl?Language=English&No=941&FID=65cce14b2f7ea53d00de4dbdc8678b80) Version 1.2, 2015-10-20
 * [Atlas-Soc QSG](http://www.terasic.com.tw/cgi-bin/page/archive_download.pl?Language=English&No=941&FID=e0bb25bbe38f85086ad8b0db968b6ad4) Version 1.1, 2015-10-08
 
-## Photos and Block Diagrams
+### Atlas-Soc Kit Examples
 
-(from <http://www.rocketboards.org/>)
-
-### Board Photos
-
-![Board Top](https://rocketboards.org/foswiki/pub/Documentation/AtlasSoCDevelopmentPlatform/Board-Top.jpg "Board Top")
-
-![Board Bottom](https://rocketboards.org/foswiki/pub/Documentation/AtlasSoCDevelopmentPlatform/Board-Bottom.jpg "Board Bottom")
-
-### Board Block Diagram
-
-![Board Block Diagram](https://rocketboards.org/foswiki/pub/Documentation/AtlasSoCDevelopmentPlatform/DE0-Nano-SoC_Block_Diagram.jpg "Board Block Diagram")
-
-### System Block Diagram
-
-![System Block Diagram](https://rocketboards.org/foswiki/pub/Documentation/AtlasSoCDevelopmentPlatform/System-Block-Diagram.jpg "System Block Diagram")
+1. [RocketBoards Website](http://rocketboards.org/)
+2. [VIP Camera With the HPS DDR3 on Atlas-SoC Kit | Projects | RocketBoards.org](http://rocketboards.org/foswiki/view/Projects/VIPCameraWithTheHPSDDR3OnAtlasSoCKit)
+3. [2.4" Touch LCD Painter Demo on Atlas-SOC | RocketBoards.org](http://rocketboards.org/foswiki/view/Projects/24TouchLCDPainterDemoOnAtlasSOC)
+4. [Linux LXDE Desktop with Multi-Touch LCD on Atlas-SoC Kit | Projects | RocketBoards.org](http://rocketboards.org/foswiki/view/Projects/LinuxLXDEDesktopWithMultiTouchLCDOnAtlasSoCKit)
+5. [Digital Camera on Atlas-SoC kit | Projects | RocketBoards.org](http://rocketboards.org/foswiki/view/Projects/5MegaCameraDisplayWithLCDOnAtlasSoCKit)
+6. [OpenCL Mandelbrot Demo on Atlas-SoC | Projects | RocketBoards.org](http://rocketboards.org/foswiki/view/Projects/OpenCLMandelbrotDemoOnAtlasSoC)
+7. [Hands on SoC Demo | Projects | RocketBoards.org](http://rocketboards.org/foswiki/view/Projects/ASDFHandsOnSoCDemo)
 
 ## What's different between the DE0-Nano-SoC kit and the Atlas-SoC kit?     
 
