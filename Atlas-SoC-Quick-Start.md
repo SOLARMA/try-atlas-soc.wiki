@@ -17,7 +17,7 @@
 > The board is running a web server and provides a web site through which you will interact with the board.
 > We strongly recommend using Google Chrome or Mozilla Firefox.
 > 
-> Open your web browser, type 192.168.7.1 into the URL pane
+> * Open your web browser, type 192.168.7.1 into the URL pane
 >
 > The web site served by the kit will be your guide as you learn about the board, play with the design examples,
 > and experience developing for Altera SoC FPGA devices.
