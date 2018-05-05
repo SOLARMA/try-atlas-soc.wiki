@@ -1,7 +1,8 @@
 ## Links to public websites
 
 * QR Code printed on DE0-Nano-SoC box: <http://cd-de0-nano-soc.terasic.com>
-* Download System CD from <http://soc.terasic.com>
+* Download the Atlas-SoC System CD from <http://soc.terasic.com>
+* Download the DE0-Nano-SoC System CD from <http://cd-de0-nano-soc.terasic.com>
 * [Atlas-SoC Development Platform](https://rocketboards.org/foswiki/view/Documentation/AtlasSoCDevelopmentPlatform) page on RocketBoards.org
 * [Terasic Atlas-SoC Kits](https://www.mouser.it/new/terasic-technologies/terasic-atlas-soc-kit/) product page on Mouser.it
 
